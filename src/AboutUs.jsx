@@ -3,11 +3,12 @@ import React from 'react'
 const AboutUs = () => {
     return (
         <div className="aboutus_container">
+           
             <p>
-                Welcome to BudgetEase Solutions, your trusted partner in simplifying budget management and financial solutions. At BudgetEase, we understand the importance of effective budget planning and strive to provide intuitive, user-friendly solutions to meet the diverse needs of our clients.
+                Welcome our Dear Clients!
             </p>
-            <p>With a commitment to efficiency and innovation, we empower individuals and businesses to take control of their finances and achieve their goals with ease.</p>
-            <p>At BudgetEase Solutions, our mission is to make budgeting effortless and accessible for everyone. Whether you're a small business owner, a busy professional, or an individual looking to manage your personal finances, we offer tailored solutions to streamline your budgeting process.
+            <p>Thank you so much for reaching out! I'm excited to hear that you're planning an event, and I’d be honored to help bring your vision to life. Whether you're organizing a wedding, birthday, corporate event, or something entirely unique, I offer personalized planning services to ensure every detail is beautifully executed. To get started, I’d love to hear more about your event including the date, location, type of event, and any ideas or themes you have in mind.</p>
+            <p>Once I have a bit more information, I’ll be happy to walk you through the next steps and how we can make your event truly unforgettable. Looking forward to working together!
             </p>
             {/* <p>                Our team of experts is dedicated to providing exceptional service and support, guiding you every step of the way to financial success. With BudgetEase Solutions, you can trust us to simplify your finances and pave the way for a brighter financial future.
             </p> */}

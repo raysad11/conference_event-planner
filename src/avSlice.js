@@ -29,8 +29,8 @@ export const avSlice = createSlice({
   },
 
   {
-      img: "https://pixabay.com/images/download/signpost-235079_640.jpg",
-      name: "Signage",
+      img: "https://img.freepik.com/free-photo/ball-pen-clipboard-with-papers_23-2147688649.jpg",
+      name: "Ballpen with Clipboards Papers",
       cost: 80,
       quantity: 0,
   },

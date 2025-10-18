@@ -7,14 +7,13 @@
 .first_page {
   display: flex;
   height: 100vh;
-  background-image: url("https://cdn.pixabay.com/photo/2018/07/05/14/45/conference-3518465_1280.jpg");
   background-size: cover;
   background-position: center;
   justify-content: center;
   align-items: center;
-  color: white;
+  color: #E4E0E1;
   overflow: hidden; 
-  background-color: rgb(185, 186, 187);
+  background-color: #A08963;
   /* position: relative; */
 }
 
@@ -34,7 +33,7 @@
 }
 
 .get-started-btn {
-  background-color:#EFC16B;
+  background-color:#43766C;
   /* color: white; */
   color: black;
   border: none;
@@ -45,7 +44,7 @@
 }
 
 .get-started-btn:hover {
-  background-color: #c1974a;
+  background-color: #C3E2C2;
 }
 
 .getstarted_btn {
@@ -61,7 +60,7 @@
   justify-content: center;
   backdrop-filter: blur(7px);
   gap: 100px;
-  background-color: rgba(51, 61, 80, 0.7);
+  background-color: rgba(51, 80, 58, 0.7);
 }
 
 .aboutus_main {

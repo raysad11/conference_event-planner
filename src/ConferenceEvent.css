@@ -26,17 +26,17 @@
     flex-direction: column;
     align-items: center;
     gap: 10px;
-    border: 1px solid lightgrey;
+    border: 1px solid #BADFDB;
     border-radius: 10px;
     padding: 10px;
-    background-color: #f9f9f9;
+    background-color: #9EB384;
     color: #333;
     width: 300px;
   }
   .text h1{
     width: 900px;
     font-size: 40px;
-    background-color: #133b6a;
+    background-color: #3396D3;
     color: white;
     width:990px;
     height: 70px;
@@ -54,7 +54,8 @@
     margin: 0 10px;
   }
   .main_container{
-    display: flex;    
+    display: flex;  
+    background-color: #EFE3C2;  
   }
   .items-information {
     display: flex;
@@ -78,7 +79,7 @@
     gap: 20px;
     font-size: 30px;
     color: #333;
-    background-color: #f9f9f9;
+    background-color: #59AC77;
     border-radius: 10px;
     padding: 10px;
     width: 400px;
@@ -94,7 +95,7 @@
     padding: 10px;
     border: 1px solid lightgrey;
     border-radius: 10px;
-    background-color: #f9f9f9;
+    background-color: #239BA7;
     color: #000;
   }
 
@@ -125,6 +126,7 @@
     width: 20px;
     height: 20px;
     padding: 5px;
+
   }
   .meal_selection label {
     font-size: 25px;
@@ -172,7 +174,7 @@
   }
   
   .display_box1::-webkit-scrollbar-thumb {
-    background-color: #ffffff; /* For Chrome, Safari, and Opera */
+    background-color: #7ADAA5; /* For Chrome, Safari, and Opera */
   }
   
   .display_box1 {
@@ -228,21 +230,21 @@
   .table_item_data th,
   .table_item_data td {
     padding: 8px;
-    border: 1px solid #ddd;
+    border: 1px solid #C5B0CD;
     font-size: 23px;
     
   }
   
   .table_item_data th {
-    background-color: #f2f2f2;
+    background-color: #A1E3F9;
   }
   
   .table_item_data tbody tr:nth-child(even) {
-    background-color: #f9f9f9;
+    background-color: #BFECFF;
   }
   
   .table_item_data tbody tr:hover {
-    background-color: #f2f2f2;
+    background-color: #E7D4B5;
   }
   
   .table_item_data tbody tr:first-child:hover {
@@ -253,14 +255,14 @@
     justify-content: space-between;
     align-items: center;
     padding: 20px 20px;
-    background-color:#133b6a;
-    color: white;
+    background-color:#008170;
+    color: #BADFDB;
     width: 100vw;
   }
   
   .company_logo {
     font-size: 30px;
-    color: #EFC16B;
+    color: #9ECAD6;
     font-weight: 700;
   }
   .nav_links{
@@ -292,8 +294,8 @@
   }
   .details_button {
     padding: 8px 16px;
-    background-color: #EFC16B;
-    color: black;
+    background-color: #331D2C;
+    color: white;
     /* border: 1px solid white; */
     font-size: 20px;
     border-radius: 5px;
@@ -320,7 +322,7 @@
         align-items: center;
         padding: 20px 20px;
         background-color: #133b6a;
-        color: white;
+        color: #BADFDB;
         width: 100vw;
     }
     .nav_links {
